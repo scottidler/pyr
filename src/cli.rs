@@ -5,7 +5,7 @@ use std::path::PathBuf;
 #[command(
     name = "pyr",
     about = "Fast Python codebase analysis for agentic LLMs",
-    version = env!("GIT_DESCRIBE"),
+    version = env!("BUILD_VERSION"),
 )]
 pub struct Cli {
     #[command(subcommand)]
