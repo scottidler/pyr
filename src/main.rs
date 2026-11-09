@@ -506,7 +506,7 @@ mod tests {
         });
 
         // functions.py should have functions, classes.py should have none at top level
-        assert!(result.len() >= 1);
+        assert!(!result.is_empty());
     }
 
     #[test]
@@ -926,7 +926,7 @@ mod tests {
         let targets = vec![fixtures_dir()];
         let result = compute_classes(&targets, &[], Visibility::All).unwrap();
         // Should have classes from multiple files
-        assert!(result.files.len() >= 1);
+        assert!(!result.files.is_empty());
     }
 
     #[test]

@@ -140,7 +140,7 @@ mod tests {
         let path = fixtures_dir().join("enums.py");
         let enums = extract_enums(&path).unwrap();
 
-        for (_, line) in &enums {
+        for line in enums.values() {
             assert!(*line > 0, "Line numbers should be positive");
         }
     }

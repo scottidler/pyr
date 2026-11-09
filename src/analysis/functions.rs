@@ -122,7 +122,7 @@ mod tests {
         let functions = extract_functions(&path).unwrap();
 
         // All line numbers should be positive
-        for (_, line) in &functions {
+        for line in functions.values() {
             assert!(*line > 0);
         }
     }

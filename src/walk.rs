@@ -132,7 +132,7 @@ mod tests {
     #[test]
     fn test_collect_python_files_single_file() {
         let path = fixtures_dir().join("functions.py");
-        let result = collect_python_files(&[path.clone()]);
+        let result = collect_python_files(std::slice::from_ref(&path));
         assert!(result.is_ok());
         let files = result.unwrap();
         assert_eq!(files.len(), 1);
